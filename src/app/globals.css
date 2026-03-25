@@ -1,26 +1,26 @@
-@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&display=swap');
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Inter', sans-serif;
+  background: #111;
+  color: #F5F5F0;
+  overflow-x: hidden;
+}
+
+@keyframes shake {
+  0%,100% { transform: translate(0,0) rotate(0deg); }
+  20%      { transform: translate(-2px,1px) rotate(-0.1deg); }
+  40%      { transform: translate(2px,-1px) rotate(0.1deg); }
+  60%      { transform: translate(-1px,2px) rotate(-0.05deg); }
+  80%      { transform: translate(1px,-1px) rotate(0.05deg); }
+}
+.is-shaking { animation: shake 0.12s infinite; }
+
+@keyframes bounceIn {
+  0%   { transform: translateX(120px); opacity: 0; }
+  60%  { transform: translateX(-8px);  opacity: 1; }
+  80%  { transform: translateX(4px); }
+  100% { transform: translateX(0); }
 }
