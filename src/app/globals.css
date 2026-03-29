@@ -1,22 +1,27 @@
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap');
 
+/* ── Reset & base ───────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
-body {
-  font-family: 'Inter', sans-serif;
-  background: #111;
-  color: #F5F5F0;
-  overflow-x: hidden;
+
+:root {
+  --crimson:    #8B1A1A;
+  --crimson-h:  #a52020;
+  --gold:       #C9A84C;
+  --gold-dim:   rgba(201,168,76,0.22);
+  --charcoal:   #1C1C1E;
+  --mid:        #5a5a60;
+  --off-white:  #F5F0E8;
+  --bg:         #FAFAF8;
+  --border:     rgba(28,28,30,0.1);
 }
 
-@keyframes shake {
-  0%,100% { transform: translate(0,0) rotate(0deg); }
-  20%      { transform: translate(-2px,1px) rotate(-0.1deg); }
-  40%      { transform: translate(2px,-1px) rotate(0.1deg); }
-  60%      { transform: translate(-1px,2px) rotate(-0.05deg); }
-  80%      { transform: translate(1px,-1px) rotate(0.05deg); }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background:  var(--bg);
+  color:       var(--charcoal);
+  overflow-x:  hidden;
 }
-.is-shaking { animation: shake 0.12s infinite; }
 
 @keyframes bounceIn {
   0%   { transform: translateX(120px); opacity: 0; }

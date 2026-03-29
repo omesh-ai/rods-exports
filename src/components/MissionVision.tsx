@@ -15,37 +15,47 @@ export default function MissionVision() {
   ];
 
   return (
-    <section style={{ background: "#F5F5F0", padding: "100px 5%" }}>
+    <section style={{ background: "var(--off-white)", padding: "100px 5%" }}>
       <style>{`
         .mv-grid {
           display: grid;
-          grid-template-columns: repeat(3, 1fr);
+          grid-template-columns: repeat(3,1fr);
           gap: 2rem;
           max-width: 1200px;
-          margin: 0 auto;
+          margin: 3rem auto 0;
         }
         .mv-card {
-          border-left: 4px solid #C9A84C;
+          border-left: 3px solid var(--gold);
           padding: 2.5rem 2rem;
-          background: #fff;
-          transition: background 0.3s;
+          background: var(--bg);
+          transition: box-shadow 0.3s;
           cursor: default;
         }
-        .mv-card:hover { background: rgba(201,168,76,0.07); }
+        .mv-card:hover { box-shadow: 0 12px 40px rgba(28,28,30,0.07); }
         @media (max-width: 768px) { .mv-grid { grid-template-columns: 1fr; } }
       `}</style>
 
-      <div style={{ maxWidth: 1200, margin: "0 auto" }}>
+      <div style={{ maxWidth:1200, margin:"0 auto" }}>
         <h2 style={{
-          fontFamily: "'Anton', sans-serif",
-          fontSize:   "clamp(2rem, 4vw, 4rem)",
-          color:      "#2C2C2C",
+          fontFamily:    "'Anton', sans-serif",
+          fontSize:      "clamp(2rem, 4vw, 4rem)",
+          color:         "var(--charcoal)",
           letterSpacing: "0.05em",
-          marginBottom: "3rem",
-          textAlign: "center",
+          textAlign:     "center",
+          marginBottom:  "0.5rem",
         }}>
           WHAT DRIVES US
         </h2>
+        <p style={{
+          fontFamily:    "'DM Sans', sans-serif",
+          fontSize:      "0.75rem",
+          letterSpacing: "0.2em",
+          color:         "var(--mid)",
+          textAlign:     "center",
+          textTransform: "uppercase",
+        }}>
+          Mission · Vision · Objectives
+        </p>
       </div>
 
       <div className="mv-grid">
@@ -53,18 +63,18 @@ export default function MissionVision() {
           <div key={c.title} className="mv-card">
             <h3 style={{
               fontFamily:    "'Anton', sans-serif",
-              fontSize:      "1.8rem",
-              color:         "#8B0000",
+              fontSize:      "1.7rem",
+              color:         "var(--crimson)",
               letterSpacing: "0.08em",
               marginBottom:  "1.2rem",
             }}>
               {c.title}
             </h3>
             <p style={{
-              fontFamily: "'Inter', sans-serif",
-              fontSize:   "0.92rem",
+              fontFamily: "'DM Sans', sans-serif",
+              fontSize:   "0.9rem",
               lineHeight: 1.85,
-              color:      "#2C2C2C",
+              color:      "var(--mid)",
               whiteSpace: "pre-line",
             }}>
               {c.text}
